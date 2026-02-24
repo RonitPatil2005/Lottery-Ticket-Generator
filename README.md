@@ -1,16 +1,53 @@
-# React + Vite
+🎰 Lottery Ticket Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive Lottery Ticket Generator built using React.js.
+This mini project generates a random 3-digit lottery ticket and checks if the total equals 15 — if yes, the user wins 🎉
 
-Currently, two official plugins are available:
+🌐 Live Demo:
+👉 https://lotteryticketgenrator.netlify.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Features
 
-## React Compiler
+🎟 Generate random 3-digit lottery tickets
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🧮 Automatic sum calculation
 
-## Expanding the ESLint configuration
+🏆 Winning condition (Sum = 15)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+⚛ Built with React functional components
+
+🔁 Dynamic UI updates using useState
+
+📱 Fully responsive design
+
+🎨 Clean and modular CSS structure
+
+🛠 Tech Stack
+
+React.js
+
+JavaScript (ES6)
+
+CSS3
+
+Vite
+
+Netlify (Deployment)
+
+🎮 How It Works
+
+Click on Buy Ticket
+
+Three random digits (0–9) are generated
+
+The sum of those digits is calculated
+
+If the total equals 15, you win 🎉
+
+Otherwise, try again!
+
+Example:
+
+Ticket: 4 6 5
+Sum: 15
+Result: 🎉 You Won!
